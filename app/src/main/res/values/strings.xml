@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ProwsAI</string>
+    <string name="search_placeholder">Search the web with ProwsAI…</string>
+    <string name="search_button">Search</string>
+    <string name="clear_search">Clear query</string>
+    <string name="category_all">All</string>
+    <string name="category_images">Images</string>
+    <string name="category_videos">Videos</string>
+    <string name="category_news">News</string>
+    <string name="privacy_settings_title">Privacy &amp; Search History</string>
+    <string name="history_off_badge">History Off</string>
+    <string name="history_on_badge">History On</string>
+    <string name="history_consent_label">Save local search history</string>
+    <string name="history_consent_desc">Off by default. ProwsAI never stores your queries unless you explicitly opt in. Turning this off immediately deletes any saved history.</string>
+    <string name="clear_history">Clear Saved History</string>
+    <string name="safesearch_label">SafeSearch</string>
+    <string name="ai_assistant_title">ProwsAI Assistant</string>
+    <string name="ai_placeholder_notice">Gemini live AI requires Firebase setup. Showing a grounded placeholder summary built directly from live search results below.</string>
+    <string name="ai_followup_placeholder">Ask a follow-up about these results…</string>
+    <string name="citations_heading">Sources &amp; Citations</string>
+    <string name="privacy_default_banner">Private by default • HTTPS enforced • History off</string>
+</resources>

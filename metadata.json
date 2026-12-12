@@ -1,0 +1,6 @@
+{
+  "name": "ProwsAI",
+  "description": "Secure AI-powered search engine combining live Firecrawl keyless web search with Gemini answers and clickable citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
